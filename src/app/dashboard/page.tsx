@@ -1,7 +1,15 @@
+
+import Navbar from "@/components/Navbar";
+
 function DashboardPage() {
   return (
-    <div>Dashboard Page</div>
-  )
-}
+    <>
+      <Navbar />
 
-export default DashboardPage
+      <div className="max-w-7xl mx-auto px-6 py-8 pt-24">
+        
+      </div>
+    </>
+  );
+}
+export default DashboardPage;
